@@ -1,0 +1,20 @@
+[
+    {
+        "roll_no": 1101,
+        "name": "Rohit",
+        "branch": "Data Science",
+        "Python": 89,
+        "SQL": 85,
+        "Excel": 98,
+        "PowerBI": 99
+    },
+    {
+        "roll_no": 1103,
+        "name": "alok",
+        "branch": "data science",
+        "Python": 95,
+        "SQL": 95,
+        "Excel": 90,
+        "PowerBI": 98
+    }
+]
